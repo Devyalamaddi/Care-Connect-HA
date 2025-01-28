@@ -1,0 +1,1 @@
+- `2025-01-28 19:27`: docs(iot): document MQTT sensor packet serialization schema - validated updates.
