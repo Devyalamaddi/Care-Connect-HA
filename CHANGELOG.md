@@ -1,0 +1,1 @@
+- `2025-05-19 15:52`: chore(changelog): log hardware sensor calibration tools - validated updates.
