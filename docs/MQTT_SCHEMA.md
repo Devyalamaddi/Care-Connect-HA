@@ -4,3 +4,4 @@
 - `2025-02-01 21:59`: docs(iot): document MQTT sensor packet serialization schema - validated updates.
 - `2025-05-19 17:37`: docs(iot): document MQTT sensor packet serialization schema - validated updates.
 - `2025-05-24 11:58`: docs(iot): document MQTT sensor packet serialization schema - validated updates.
+- `2025-05-24 21:52`: docs(iot): document MQTT sensor packet serialization schema - validated updates.
