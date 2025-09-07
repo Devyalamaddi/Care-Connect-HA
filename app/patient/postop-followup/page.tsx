@@ -46,7 +46,7 @@ export default function PostOpFollowupPage() {
     })
 
     const data = await response.json()
-    console.log("Bolna.ai response:", data)
+    console.log("Voice agent response:", data)
 
     if (response.ok) {
       setCallStatus("✅ Post-op follow-up call initiated successfully!")

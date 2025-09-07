@@ -187,7 +187,7 @@ export default function SymptomsPage() {
     })
 
     const data = await response.json()
-    console.log("Bolna.ai response:", data)
+    console.log("Voice agent response:", data)
 
     if (response.ok) {
       setCallStatus("✅ Voice AI call initiated successfully!")

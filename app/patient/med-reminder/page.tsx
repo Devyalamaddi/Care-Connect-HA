@@ -90,7 +90,7 @@ export default function MedReminderPage() {
     })
 
     const data = await response.json()
-    console.log("Bolna.ai response:", data)
+    console.log(" Voice agent response:", data)
 
     if (response.ok) {
       setCallStatus("✅ Med-reminder call initiated! (Call will hang up after 10 seconds)")
