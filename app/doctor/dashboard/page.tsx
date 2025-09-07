@@ -7,6 +7,7 @@ import { Badge } from "@/components/ui/badge"
 import { Input } from "@/components/ui/input"
 import { Users, Calendar, Clock, Video, Search, Phone, MessageSquare, AlertTriangle, CheckCircle } from "lucide-react"
 import { DoctorLayout } from "@/components/doctor/doctor-layout"
+import { RoleProtector } from "@/components/auth/role-protector"
 import { mockDoctorData } from "@/lib/mock-data"
 import { useLanguage } from "@/components/language/language-provider"
 import { GoogleMeetButton } from "@/components/common/google-meet-button"
@@ -68,7 +69,8 @@ export default function DoctorDashboard() {
   }
 
   return (
-    <DoctorLayout>
+    <RoleProtector allowedRoles={["doctor"]}>
+      <DoctorLayout>
       <div className="space-y-6">
         {/* Welcome Section */}
         <div>
@@ -230,5 +232,6 @@ export default function DoctorDashboard() {
         </Card>
       </div>
     </DoctorLayout>
+    </RoleProtector>
   )
 }

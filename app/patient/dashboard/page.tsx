@@ -6,6 +6,7 @@ import { Button } from "@/components/ui/button"
 import { Badge } from "@/components/ui/badge"
 import { Calendar, FileText, MessageSquare, Plus, Activity, Heart, Thermometer, Weight, AlarmClock } from "lucide-react"
 import { PatientLayout } from "@/components/patient/patient-layout"
+import { RoleProtector } from "@/components/auth/role-protector"
 import { mockPatientData } from "@/lib/mock-data"
 import { useLanguage } from "@/components/language/language-provider"
 import Link from "next/link"
@@ -15,7 +16,8 @@ export default function PatientDashboard() {
   const [patient] = useState(mockPatientData.patients[0])
 
   return (
-    <PatientLayout>
+    <RoleProtector allowedRoles={["patient"]}>
+      <PatientLayout>
       <div className="space-y-6">
         {/* Welcome Section */}
         <div>
@@ -197,5 +199,6 @@ export default function PatientDashboard() {
         </Card>
       </div>
     </PatientLayout>
+    </RoleProtector>
   )
 }

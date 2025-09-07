@@ -3,6 +3,7 @@
 import { useState, useEffect } from "react"
 import { DoctorEmergencyAlerts } from "@/components/doctor/emergency-alerts"
 import { PoliceLayout } from "@/components/police/police-layout"
+import { RoleProtector } from "@/components/auth/role-protector"
 
 export default function PoliceDashboard() {
   const [showEmergencyAlert, setShowEmergencyAlert] = useState(false)
@@ -27,16 +28,18 @@ export default function PoliceDashboard() {
   }, [])
 
   return (
-    <PoliceLayout>
-      <div className="space-y-6">
-        <h2 className="text-2xl font-bold">Emergency Alerts</h2>
-        {!showEmergencyAlert && (
-          <div className="p-6 bg-green-100 text-green-800 rounded-lg border border-green-300">
-            There are currently no emergency alerts.
-          </div>
-        )}
-        {showEmergencyAlert && <DoctorEmergencyAlerts />}
-      </div>
-    </PoliceLayout>
+    <RoleProtector allowedRoles={["police"]}>
+      <PoliceLayout>
+        <div className="space-y-6">
+          <h2 className="text-2xl font-bold">Emergency Alerts</h2>
+          {!showEmergencyAlert && (
+            <div className="p-6 bg-green-100 text-green-800 rounded-lg border border-green-300">
+              There are currently no emergency alerts.
+            </div>
+          )}
+          {showEmergencyAlert && <DoctorEmergencyAlerts />}
+        </div>
+      </PoliceLayout>
+    </RoleProtector>
   )
 }
