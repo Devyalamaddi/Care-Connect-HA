@@ -29,7 +29,16 @@ export default function RootLayout({
   children: React.ReactNode
 }) {
   return (
-    <ClerkProvider>
+    <ClerkProvider
+      appearance={{
+        cssLayerName: 'clerk',
+        variables: {
+          colorPrimary: '#3b82f6',
+          borderRadius: '0.75rem',
+          fontFamily: 'Inter, system-ui, sans-serif'
+        }
+      }}
+    >
       <html lang="en" suppressHydrationWarning>
         <body className={inter.className}>
           <ThemeProvider attribute="class" defaultTheme="light" enableSystem disableTransitionOnChange>

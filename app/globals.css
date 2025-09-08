@@ -1,5 +1,6 @@
 @tailwind base;
 @tailwind components;
+@layer clerk;
 @tailwind utilities;
 
 @layer base {
@@ -75,6 +76,10 @@
 
 ::-webkit-scrollbar-track {
   @apply bg-gray-100 dark:bg-gray-800;
+}
+
+[data-localization-key="devPage.devMode"] {
+  display: none !important;
 }
 
 ::-webkit-scrollbar-thumb {
