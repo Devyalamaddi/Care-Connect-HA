@@ -6,8 +6,9 @@ export default clerkMiddleware(async (auth, req) => {
   const { userId, sessionId } = await auth()
   const url = req.nextUrl.pathname
   
-  // Skip protection for auth routes and static files
-  if (url.startsWith('/auth') || 
+  // Skip protection for auth routes, static files, and the root route
+  if (url === '/' ||
+      url.startsWith('/auth') || 
       url.startsWith('/_next') || 
       url.match(/\.(?:html?|css|js(?!on)|jpe?g|webp|png|gif|svg|ttf|woff2?|ico|csv|docx?|xlsx?|zip|webmanifest)$/)) {
     return NextResponse.next()
