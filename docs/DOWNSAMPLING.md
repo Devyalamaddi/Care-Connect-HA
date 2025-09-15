@@ -1,1 +1,2 @@
 - `2025-02-01 12:25`: docs(timeseries): detail InfluxDB downsampling retention policy - validated updates.
+- `2025-09-15 15:02`: docs(timeseries): detail InfluxDB downsampling retention policy - validated updates.
