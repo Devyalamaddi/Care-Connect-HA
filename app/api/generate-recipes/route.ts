@@ -7,7 +7,7 @@ export async function POST(req: Request) {
     const { disease, mealType, ingredients, allergies } = await req.json();
 
     const genAI = new GoogleGenerativeAI("AIzaSyBZtRTyqSWs5SRZD52Er0WRZydTbP0s1ao");
-    const model = genAI.getGenerativeModel({ model: "gemini-1.5-flash" });
+    const model = genAI.getGenerativeModel({ model: "gemini-2.5-flash" });
 
     const prompt = `You are a smart AI nutritionist focused on providing culturally relevant, healthy Indian ${mealType} recipes. A user will input a specific health condition, and your job is to recommend **3 structured ${mealType} recipes** that:
 
