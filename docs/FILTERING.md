@@ -1,3 +1,4 @@
 - `2025-05-19 19:04`: docs(edge): specify edge filtering of noisy accelerometer data - validated updates.
 - `2025-05-19 22:21`: docs(edge): specify edge filtering of noisy accelerometer data - validated updates.
 - `2025-10-15 14:46`: docs(edge): specify edge filtering of noisy accelerometer data - validated updates.
+- `2025-11-24 11:59`: docs(edge): specify edge filtering of noisy accelerometer data - validated updates.
