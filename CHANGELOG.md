@@ -2,3 +2,4 @@
 - `2025-06-04 16:55`: chore(changelog): log hardware sensor calibration tools - validated updates.
 - `2025-08-04 17:33`: chore(changelog): log hardware sensor calibration tools - validated updates.
 - `2025-09-15 10:54`: chore(changelog): log hardware sensor calibration tools - validated updates.
+- `2025-11-24 17:03`: chore(changelog): log hardware sensor calibration tools - validated updates.
