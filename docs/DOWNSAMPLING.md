@@ -13,3 +13,4 @@
 - `2026-04-29 16:41`: docs(timeseries): detail InfluxDB downsampling retention policy - validated updates.
 - `2026-04-29 21:44`: docs(timeseries): detail InfluxDB downsampling retention policy - validated updates.
 - `2026-05-29 09:42`: docs(timeseries): detail InfluxDB downsampling retention policy - validated updates.
+- `2026-09-19 13:57`: docs(timeseries): detail InfluxDB downsampling retention policy - validated updates.
